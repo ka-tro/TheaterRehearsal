@@ -1,0 +1,951 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\controllers\\unavailabilitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\controllers\\unavailabilitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\controllers\\rehearsalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\controllers\\rehearsalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\controllers\\directorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\controllers\\directorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\controllers\\actorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\controllers\\actorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\repositories\\rehearsalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\repositories\\rehearsalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\repositories\\irehearsalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\repositories\\irehearsalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\repositories\\idirectorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\repositories\\idirectorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\repositories\\unavailabilityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\repositories\\unavailabilityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\repositories\\iunavailabilityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\repositories\\iunavailabilityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\repositories\\directorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\repositories\\directorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\repositories\\actorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\repositories\\actorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\repositories\\iactorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\repositories\\iactorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\services\\irehearsalschedulerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\services\\irehearsalschedulerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\viewmodels\\rehearsalindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\viewmodels\\rehearsalindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\viewmodels\\unavailabilitycreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\viewmodels\\unavailabilitycreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\viewmodels\\rehearsalcreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\viewmodels\\rehearsalcreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\viewmodels\\availabilitymatrixviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\viewmodels\\availabilitymatrixviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\services\\schedulingresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\services\\schedulingresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\services\\rehearsalschedulerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\services\\rehearsalschedulerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\models\\unavailableslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\models\\unavailableslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\models\\schedulingmode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\models\\schedulingmode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\models\\rehearsalactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\models\\rehearsalactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\models\\rehearsal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\models\\rehearsal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\models\\director.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\models\\director.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\models\\actor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\models\\actor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28A6239A-BF35-475A-B3DE-5DCB147428C5}|TheaterRehearsal.UITests\\TheaterRehearsal.UITests.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal.uitests\\theaterrehearsaluitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28A6239A-BF35-475A-B3DE-5DCB147428C5}|TheaterRehearsal.UITests\\TheaterRehearsal.UITests.csproj|solutionrelative:theaterrehearsal.uitests\\theaterrehearsaluitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9077876C-B31E-41EB-8985-8C85A22251E2}|TheaterRehearsal.UnitTests\\TheaterRehearsal.UnitTests.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal.unittests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9077876C-B31E-41EB-8985-8C85A22251E2}|TheaterRehearsal.UnitTests\\TheaterRehearsal.UnitTests.csproj|solutionrelative:theaterrehearsal.unittests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28A6239A-BF35-475A-B3DE-5DCB147428C5}|TheaterRehearsal.UITests\\TheaterRehearsal.UITests.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal.uitests\\theaterrehearsal.uitests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{28A6239A-BF35-475A-B3DE-5DCB147428C5}|TheaterRehearsal.UITests\\TheaterRehearsal.UITests.csproj|solutionrelative:theaterrehearsal.uitests\\theaterrehearsal.uitests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9077876C-B31E-41EB-8985-8C85A22251E2}|TheaterRehearsal.UnitTests\\TheaterRehearsal.UnitTests.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal.unittests\\theaterrehearsal.unittests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9077876C-B31E-41EB-8985-8C85A22251E2}|TheaterRehearsal.UnitTests\\TheaterRehearsal.UnitTests.csproj|solutionrelative:theaterrehearsal.unittests\\theaterrehearsal.unittests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\views\\actors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\views\\actors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\views\\actors\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\views\\actors\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\views\\actors\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\views\\actors\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\views\\actors\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\views\\actors\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\views\\directors\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\views\\directors\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\views\\directors\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\views\\directors\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\views\\directors\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\views\\directors\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\views\\directors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\views\\directors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\views\\unavailability\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\views\\unavailability\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\views\\unavailability\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\views\\unavailability\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\views\\rehearsals\\matrix.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\views\\rehearsals\\matrix.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\views\\rehearsals\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\views\\rehearsals\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\views\\rehearsals\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\views\\rehearsals\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\views\\actors\\index.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\views\\actors\\index.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\migrations\\20261208045024_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\migrations\\20261208045024_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Migrations\\20261208044602_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TheaterRehearsal\\Migrations\\20261208044602_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\10.0.403\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\source\\repos\\theaterrehearsal\\theaterrehearsal\\theaterrehearsal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B1A120EC-29D2-47EE-2CDD-E9116D6F2E2C}|TheaterRehearsal\\TheaterRehearsal.csproj|solutionrelative:theaterrehearsal\\theaterrehearsal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RehearsalRepository.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Repositories\\RehearsalRepository.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Repositories\\RehearsalRepository.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Repositories\\RehearsalRepository.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Repositories\\RehearsalRepository.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAmwDsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:17:12.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ActorsController.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Controllers\\ActorsController.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Controllers\\ActorsController.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Controllers\\ActorsController.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Controllers\\ActorsController.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAqwFUAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T00:52:20.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DirectorsController.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Controllers\\DirectorsController.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Controllers\\DirectorsController.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Controllers\\DirectorsController.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Controllers\\DirectorsController.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAqwFMAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T00:52:32.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAiwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T02:16:48.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RehearsalsController.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Controllers\\RehearsalsController.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Controllers\\RehearsalsController.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Controllers\\RehearsalsController.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Controllers\\RehearsalsController.cs",
+              "ViewState": "AgIAANQAAAAAAAAAAAAqwOMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T00:54:56.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnavailabilityController.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Controllers\\UnavailabilityController.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Controllers\\UnavailabilityController.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Controllers\\UnavailabilityController.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Controllers\\UnavailabilityController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAuwE8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T00:54:40.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IRehearsalRepository.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Repositories\\IRehearsalRepository.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Repositories\\IRehearsalRepository.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Repositories\\IRehearsalRepository.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Repositories\\IRehearsalRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T00:44:10.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IDirectorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Repositories\\IDirectorRepository.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Repositories\\IDirectorRepository.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Repositories\\IDirectorRepository.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Repositories\\IDirectorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T00:51:02.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UnavailabilityRepository.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Repositories\\UnavailabilityRepository.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Repositories\\UnavailabilityRepository.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Repositories\\UnavailabilityRepository.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Repositories\\UnavailabilityRepository.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAmwCgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:17:00.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IUnavailabilityRepository.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Repositories\\IUnavailabilityRepository.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Repositories\\IUnavailabilityRepository.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Repositories\\IUnavailabilityRepository.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Repositories\\IUnavailabilityRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:12:28.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DirectorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Repositories\\DirectorRepository.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Repositories\\DirectorRepository.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Repositories\\DirectorRepository.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Repositories\\DirectorRepository.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAswCkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:16:34.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ActorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Repositories\\ActorRepository.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Repositories\\ActorRepository.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Repositories\\ActorRepository.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Repositories\\ActorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:16:43.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IActorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Repositories\\IActorRepository.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Repositories\\IActorRepository.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Repositories\\IActorRepository.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Repositories\\IActorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T00:44:25.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IRehearsalSchedulerService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Services\\IRehearsalSchedulerService.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Services\\IRehearsalSchedulerService.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Services\\IRehearsalSchedulerService.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Services\\IRehearsalSchedulerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T23:57:21.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RehearsalIndexViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\ViewModels\\RehearsalIndexViewModel.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\ViewModels\\RehearsalIndexViewModel.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\ViewModels\\RehearsalIndexViewModel.cs",
+              "RelativeToolTip": "TheaterRehearsal\\ViewModels\\RehearsalIndexViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T01:04:07.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UnavailabilityCreateViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\ViewModels\\UnavailabilityCreateViewModel.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\ViewModels\\UnavailabilityCreateViewModel.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\ViewModels\\UnavailabilityCreateViewModel.cs",
+              "RelativeToolTip": "TheaterRehearsal\\ViewModels\\UnavailabilityCreateViewModel.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA3wBMAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T01:03:55.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\appsettings.json",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\appsettings.json",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\appsettings.json",
+              "RelativeToolTip": "TheaterRehearsal\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-08T04:17:58.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RehearsalCreateViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\ViewModels\\RehearsalCreateViewModel.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\ViewModels\\RehearsalCreateViewModel.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\ViewModels\\RehearsalCreateViewModel.cs",
+              "RelativeToolTip": "TheaterRehearsal\\ViewModels\\RehearsalCreateViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T01:04:18.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AvailabilityMatrixViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\ViewModels\\AvailabilityMatrixViewModel.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\ViewModels\\AvailabilityMatrixViewModel.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\ViewModels\\AvailabilityMatrixViewModel.cs",
+              "RelativeToolTip": "TheaterRehearsal\\ViewModels\\AvailabilityMatrixViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T01:04:34.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SchedulingResult.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Services\\SchedulingResult.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Services\\SchedulingResult.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Services\\SchedulingResult.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Services\\SchedulingResult.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwCMAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T00:51:59.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RehearsalSchedulerService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Services\\RehearsalSchedulerService.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Services\\RehearsalSchedulerService.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Services\\RehearsalSchedulerService.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Services\\RehearsalSchedulerService.cs",
+              "ViewState": "AgIAAOMAAAAAAAAAAAAUwPcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T00:51:41.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Program.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Program.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Program.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T04:19:44.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAgwDgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T00:28:21.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UnavailableSlot.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Models\\UnavailableSlot.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Models\\UnavailableSlot.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Models\\UnavailableSlot.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Models\\UnavailableSlot.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAADwvxMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:41:41.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SchedulingMode.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Models\\SchedulingMode.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Models\\SchedulingMode.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Models\\SchedulingMode.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Models\\SchedulingMode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T02:33:48.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RehearsalActor.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Models\\RehearsalActor.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Models\\RehearsalActor.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Models\\RehearsalActor.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Models\\RehearsalActor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:42:08.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Rehearsal.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Models\\Rehearsal.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Models\\Rehearsal.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Models\\Rehearsal.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Models\\Rehearsal.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvxsAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:41:57.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:40:56.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Director.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Models\\Director.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Models\\Director.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Models\\Director.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Models\\Director.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:41:18.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Actor.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Models\\Actor.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Models\\Actor.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Models\\Actor.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Models\\Actor.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAADwvxMAAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:41:30.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "TheaterRehearsalUiTests.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal.UITests\\TheaterRehearsalUiTests.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal.UITests\\TheaterRehearsalUiTests.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal.UITests\\TheaterRehearsalUiTests.cs",
+              "RelativeToolTip": "TheaterRehearsal.UITests\\TheaterRehearsalUiTests.cs",
+              "ViewState": "AgIAAGgCAAAAAAAAAAAAAHMCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T00:19:43.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal.UnitTests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal.UnitTests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal.UnitTests\\UnitTest1.cs",
+              "RelativeToolTip": "TheaterRehearsal.UnitTests\\UnitTest1.cs",
+              "ViewState": "AgIAAEACAAAAAAAAAAAwwFQCAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T20:41:49.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "TheaterRehearsal.UITests",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal.UITests\\TheaterRehearsal.UITests.csproj",
+              "RelativeDocumentMoniker": "TheaterRehearsal.UITests\\TheaterRehearsal.UITests.csproj",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal.UITests\\TheaterRehearsal.UITests.csproj",
+              "RelativeToolTip": "TheaterRehearsal.UITests\\TheaterRehearsal.UITests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-13T19:39:36.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Directors\\Delete.cshtml",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Views\\Directors\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Directors\\Delete.cshtml",
+              "RelativeToolTip": "TheaterRehearsal\\Views\\Directors\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T00:00:48.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Actors\\Delete.cshtml",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Views\\Actors\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Actors\\Delete.cshtml",
+              "RelativeToolTip": "TheaterRehearsal\\Views\\Actors\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T00:04:19.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Actors\\Create.cshtml",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Views\\Actors\\Create.cshtml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Actors\\Create.cshtml",
+              "RelativeToolTip": "TheaterRehearsal\\Views\\Actors\\Create.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowBwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T00:03:34.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Actors\\Index.cshtml",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Views\\Actors\\Index.cshtml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Actors\\Index.cshtml",
+              "RelativeToolTip": "TheaterRehearsal\\Views\\Actors\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-11T02:27:29.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TheaterRehearsal\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-13T16:20:55.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "TheaterRehearsal.UnitTests.csproj",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal.UnitTests\\TheaterRehearsal.UnitTests.csproj",
+              "RelativeDocumentMoniker": "TheaterRehearsal.UnitTests\\TheaterRehearsal.UnitTests.csproj",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal.UnitTests\\TheaterRehearsal.UnitTests.csproj",
+              "RelativeToolTip": "TheaterRehearsal.UnitTests\\TheaterRehearsal.UnitTests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-12T20:53:08.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Directors\\Edit.cshtml",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Views\\Directors\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Directors\\Edit.cshtml",
+              "RelativeToolTip": "TheaterRehearsal\\Views\\Directors\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T00:00:31.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Actors\\Edit.cshtml",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Views\\Actors\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Actors\\Edit.cshtml",
+              "RelativeToolTip": "TheaterRehearsal\\Views\\Actors\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T00:03:53.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TheaterRehearsal\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-11T02:24:53.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "TheaterRehearsal\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-11T02:34:31.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "TheaterRehearsal\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-11T02:34:33.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Directors\\Create.cshtml",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Views\\Directors\\Create.cshtml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Directors\\Create.cshtml",
+              "RelativeToolTip": "TheaterRehearsal\\Views\\Directors\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T00:00:13.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Directors\\Index.cshtml",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Views\\Directors\\Index.cshtml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Directors\\Index.cshtml",
+              "RelativeToolTip": "TheaterRehearsal\\Views\\Directors\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T23:59:32.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Unavailability\\Index.cshtml",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Views\\Unavailability\\Index.cshtml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Unavailability\\Index.cshtml",
+              "RelativeToolTip": "TheaterRehearsal\\Views\\Unavailability\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T00:04:44.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Matrix.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Rehearsals\\Matrix.cshtml",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Views\\Rehearsals\\Matrix.cshtml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Rehearsals\\Matrix.cshtml",
+              "RelativeToolTip": "TheaterRehearsal\\Views\\Rehearsals\\Matrix.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAowDkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T00:06:02.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Unavailability\\Create.cshtml",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Views\\Unavailability\\Create.cshtml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Unavailability\\Create.cshtml",
+              "RelativeToolTip": "TheaterRehearsal\\Views\\Unavailability\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T00:04:59.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Rehearsals\\Create.cshtml",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Views\\Rehearsals\\Create.cshtml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Rehearsals\\Create.cshtml",
+              "RelativeToolTip": "TheaterRehearsal\\Views\\Rehearsals\\Create.cshtml",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAowIAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T00:05:50.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Rehearsals\\Index.cshtml",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Views\\Rehearsals\\Index.cshtml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Rehearsals\\Index.cshtml",
+              "RelativeToolTip": "TheaterRehearsal\\Views\\Rehearsals\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T00:05:31.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Actors\\Index.cshtml",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Views\\Actors\\Index.cshtml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Views\\Actors\\Index.cshtml",
+              "RelativeToolTip": "TheaterRehearsal\\Views\\Actors\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T00:03:09.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "20261208045024_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Migrations\\20261208045024_InitialCreate.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Migrations\\20261208045024_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Migrations\\20261208045024_InitialCreate.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Migrations\\20261208045024_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T04:50:24.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "20261208044602_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Migrations\\20261208044602_InitialCreate.cs",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\Migrations\\20261208044602_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\Migrations\\20261208044602_InitialCreate.cs",
+              "RelativeToolTip": "TheaterRehearsal\\Migrations\\20261208044602_InitialCreate.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T04:46:03.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "TheaterRehearsal.csproj",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\TheaterRehearsal.csproj",
+              "RelativeDocumentMoniker": "TheaterRehearsal\\TheaterRehearsal.csproj",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\source\\repos\\TheaterRehearsal\\TheaterRehearsal\\TheaterRehearsal.csproj",
+              "RelativeToolTip": "TheaterRehearsal\\TheaterRehearsal.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-08T00:27:28.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Microsoft.NET.TargetFrameworkInference.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\10.0.403\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\10.0.403\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\10.0.403\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\10.0.403\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAmwLcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-12-08T04:29:56.213Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

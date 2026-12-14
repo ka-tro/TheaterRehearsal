@@ -1,0 +1,74 @@
+﻿@model TheaterRehearsal.ViewModels.UnavailabilityCreateViewModel
+@{
+    ViewData["Title"] = "Додати недоступність";
+}
+
+<h2 class="mb-3">Фіксація періоду недоступності</h2>
+
+<form asp-action="Create" method="post" class="col-md-6">
+    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+    <div class="mb-3">
+        <label asp-for="TargetType" class="form-label"></label>
+        <select asp-for="TargetType" id="TargetType" class="form-select" onchange="toggleTarget()">
+            <option value="Actor">Актор</option>
+            <option value="Director">Режисер</option>
+        </select>
+    </div>
+
+    <div class="mb-3" id="actorBlock">
+        <label asp-for="ActorId" class="form-label"></label>
+        <select asp-for="ActorId" class="form-select">
+            <option value="">-- Оберіть актора --</option>
+            @foreach (var a in Model.Actors)
+            {
+                <option value="@a.Id">@a.Surname @a.Name (@a.Role)</option>
+            }
+        </select>
+        <span asp-validation-for="ActorId" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3" id="directorBlock" style="display:none;">
+        <label asp-for="DirectorId" class="form-label"></label>
+        <select asp-for="DirectorId" class="form-select">
+            <option value="">-- Оберіть режисера --</option>
+            @foreach (var d in Model.Directors)
+            {
+                <option value="@d.Id">@d.Surname @d.Name</option>
+            }
+        </select>
+        <span asp-validation-for="DirectorId" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="StartTime" class="form-label"></label>
+        <input asp-for="StartTime" type="datetime-local" asp-format="{0:yyyy-MM-ddTHH:mm}" class="form-control" />
+        <span asp-validation-for="StartTime" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="EndTime" class="form-label"></label>
+        <input asp-for="EndTime" type="datetime-local" asp-format="{0:yyyy-MM-ddTHH:mm}" class="form-control" />
+        <span asp-validation-for="EndTime" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Reason" class="form-label"></label>
+        <input asp-for="Reason" class="form-control" placeholder="Наприклад: Інша вистава, лікарняний" />
+        <span asp-validation-for="Reason" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Зберегти</button>
+    <a asp-action="Index" class="btn btn-outline-secondary">Назад</a>
+</form>
+
+@section Scripts {
+    <script>
+        function toggleTarget() {
+            const type = document.getElementById('TargetType').value;
+            document.getElementById('actorBlock').style.display = type === 'Actor' ? 'block' : 'none';
+            document.getElementById('directorBlock').style.display = type === 'Director' ? 'block' : 'none';
+        }
+        toggleTarget();
+    </script>
+}

@@ -1,0 +1,41 @@
+﻿@model List<TheaterRehearsal.Models.UnavailableSlot>
+@{
+    ViewData["Title"] = "Графік недоступності";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h2>Періоди недоступності</h2>
+    <a asp-action="Create" class="btn btn-primary">+ Додати запис</a>
+</div>
+
+<table class="table table-striped align-middle">
+    <thead class="table-dark">
+        <tr>
+            <th>Особа</th>
+            <th>Посада</th>
+            <th>Початок</th>
+            <th>Завершення</th>
+            <th>Причина</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td class="fw-semibold">
+                    @(item.Director != null ? $"{item.Director.Surname} {item.Director.Name}" : $"{item.Actor?.Surname} {item.Actor?.Name}")
+                </td>
+                <td>@(item.Director != null ? "Режисер" : "Актор")</td>
+                <td>@item.StartTime.ToString("dd.MM.yyyy HH:mm")</td>
+                <td>@item.EndTime.ToString("dd.MM.yyyy HH:mm")</td>
+                <td>@item.Reason</td>
+                <td class="text-end">
+                    <form asp-action="Delete" asp-route-id="@item.Id" method="post" onsubmit="return confirm('Видалити цей запис?');">
+                        <button type="submit" class="btn btn-sm btn-outline-danger">Видалити</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,14 @@
+﻿@model TheaterRehearsal.Models.Director
+@{
+    ViewData["Title"] = "Видалити режисера";
+}
+
+<h2>Підтвердження видалення</h2>
+<div class="alert alert-warning mt-3">
+    Ви дійсно бажаєте видалити режисера <strong>@Model.Surname @Model.Name</strong>?
+</div>
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Видалити</button>
+    <a asp-action="Index" class="btn btn-outline-secondary">Скасувати</a>
+</form>

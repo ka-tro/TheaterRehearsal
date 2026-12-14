@@ -1,0 +1,68 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - StageSync Театр</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom box-shadow mb-4">
+            <div class="container">
+                <a class="navbar-brand fw-bold" asp-controller="Rehearsals" asp-action="Index">🎭 StageSync</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Rehearsals" asp-action="Index">Розклад репетицій</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Rehearsals" asp-action="Create">Призначити репетицію</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Rehearsals" asp-action="Matrix">Матриця зайнятості</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Unavailability" asp-action="Index">Графік недоступності</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Actors" asp-action="Index">Актори</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Directors" asp-action="Index">Режисери</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        @if (TempData["SuccessMessage"] != null)
+        {
+            <div class="alert alert-success alert-dismissible fade show" role="alert">
+                @TempData["SuccessMessage"]
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            </div>
+        }
+
+        <main role="main" class="pb-4">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted py-3 mt-4">
+        <div class="container text-center">
+            &copy; 2026 StageSync — Система управління акторським складом та планування репетицій театру
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

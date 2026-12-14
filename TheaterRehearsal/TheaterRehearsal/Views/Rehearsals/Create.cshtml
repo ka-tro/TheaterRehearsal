@@ -1,0 +1,129 @@
+﻿@model TheaterRehearsal.ViewModels.RehearsalCreateViewModel
+@{
+    ViewData["Title"] = "Призначення репетиції";
+}
+
+<h2 class="mb-3">Призначення репетиції</h2>
+
+<div asp-validation-summary="All" class="alert alert-danger" style="display:@(ViewData.ModelState.IsValid ? "none" : "block")"></div>
+
+<form asp-action="Create" method="post">
+    <div class="row">
+        <div class="col-md-6">
+            <div class="card mb-3">
+                <div class="card-header fw-bold">Основні параметри</div>
+                <div class="card-body">
+                    <div class="mb-3">
+                        <label asp-for="Title" class="form-label"></label>
+                        <input asp-for="Title" class="form-control" placeholder="Наприклад: Прогін 1-го акту «Лісова пісня»" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="DirectorId" class="form-label"></label>
+                        <select asp-for="DirectorId" class="form-select">
+                            @foreach (var d in Model.Directors)
+                            {
+                                <option value="@d.Id">@d.Surname @d.Name</option>
+                            }
+                        </select>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <label asp-for="StartTime" class="form-label"></label>
+                            <input asp-for="StartTime" id="StartTime" type="datetime-local" asp-format="{0:yyyy-MM-ddTHH:mm}" class="form-control" />
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="EndTime" class="form-label"></label>
+                            <input asp-for="EndTime" id="EndTime" type="datetime-local" asp-format="{0:yyyy-MM-ddTHH:mm}" class="form-control" />
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-md-7">
+                            <label asp-for="SchedulingMode" class="form-label"></label>
+                            <select asp-for="SchedulingMode" asp-items="Html.GetEnumSelectList<TheaterRehearsal.Models.SchedulingMode>()" class="form-select"></select>
+                        </div>
+                        <div class="col-md-5">
+                            <label asp-for="MinQuorum" class="form-label"></label>
+                            <input asp-for="MinQuorum" type="number" min="1" class="form-control" />
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="DurationMinutes" class="form-label"></label>
+                        <input asp-for="DurationMinutes" type="number" step="30" min="30" max="480" class="form-control" />
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card mb-3">
+                <div class="card-header fw-bold">Запрошений акторський склад (активні)</div>
+                <div class="card-body" style="max-height: 360px; overflow-y: auto;">
+                    @foreach (var actor in Model.Actors)
+                    {
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" name="SelectedActorIds"
+                                   value="@actor.Id" id="actor_@actor.Id" checked="@actor.IsSelected" />
+                            <label class="form-check-label" for="actor_@actor.Id">
+                                <strong>@actor.FullName</strong> <span class="text-muted">(@actor.Role)</span>
+                            </label>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="d-flex gap-2 mb-4">
+        <button type="submit" name="actionType" value="save" class="btn btn-primary">Запланувати репетицію</button>
+        <button type="submit" name="actionType" value="suggest" class="btn btn-outline-info">Підібрати оптимальні вікна на цю дату</button>
+        <a asp-action="Index" class="btn btn-outline-secondary">Скасувати</a>
+    </div>
+</form>
+
+@if (Model.SuggestedSlots.Any())
+{
+    <div class="card border-info mb-4">
+        <div class="card-header bg-info text-dark fw-bold">Рекомендовані вільні інтервали</div>
+        <div class="card-body">
+            <table class="table table-sm align-middle mb-0">
+                <thead>
+                    <tr>
+                        <th>Час</th>
+                        <th>Доступно акторів</th>
+                        <th>Хто відсутній</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var slot in Model.SuggestedSlots)
+                    {
+                        <tr>
+                            <td><strong>@slot.StartTime.ToString("HH:mm") – @slot.EndTime.ToString("HH:mm")</strong></td>
+                            <td>@slot.AvailableActorsCount із @slot.TotalInvitedCount</td>
+                            <td class="text-muted">@(slot.UnavailableActorNames.Any() ? string.Join(", ", slot.UnavailableActorNames) : "Усі вільні")</td>
+                            <td class="text-end">
+                                <button type="button" class="btn btn-sm btn-success"
+                                        onclick="applySlot('@slot.StartTime.ToString("yyyy-MM-ddTHH:mm")', '@slot.EndTime.ToString("yyyy-MM-ddTHH:mm")')">
+                                    Підставити час
+                                </button>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+}
+
+@section Scripts {
+    <script>
+        function applySlot(start, end) {
+            document.getElementById('StartTime').value = start;
+            document.getElementById('EndTime').value = end;
+        }
+    </script>
+}

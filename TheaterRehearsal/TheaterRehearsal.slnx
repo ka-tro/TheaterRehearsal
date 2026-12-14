@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="TheaterRehearsal.UITests/TheaterRehearsal.UITests.csproj" Id="28a6239a-bf35-475a-b3de-5dcb147428c5" />
+  <Project Path="TheaterRehearsal.UnitTests/TheaterRehearsal.UnitTests.csproj" Id="9077876c-b31e-41eb-8985-8c85a22251e2" />
+  <Project Path="TheaterRehearsal/TheaterRehearsal.csproj" />
+</Solution>

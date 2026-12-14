@@ -1,0 +1,58 @@
+﻿@using TheaterRehearsal.ViewModels
+@model AvailabilityMatrixViewModel
+@{
+    ViewData["Title"] = "Матриця зайнятості";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h2>Матриця зайнятості на @Model.SelectedDate.ToString("dd.MM.yyyy")</h2>
+    <form method="get" class="d-flex gap-2">
+        <input type="date" name="date" value="@Model.SelectedDate.ToString("yyyy-MM-dd")" class="form-control" />
+        <button type="submit" class="btn btn-primary">Показати</button>
+    </form>
+</div>
+
+<div class="mb-3 d-flex gap-3">
+    <span><span class="badge bg-success">&nbsp;&nbsp;</span> Вільний</span>
+    <span><span class="badge bg-warning text-dark">&nbsp;&nbsp;</span> Репетиція</span>
+    <span><span class="badge bg-danger">&nbsp;&nbsp;</span> Недоступний</span>
+</div>
+
+<div class="table-responsive">
+    <table class="table table-bordered table-sm text-center align-middle">
+        <thead class="table-dark">
+            <tr>
+                <th class="text-start">Учасник трупи</th>
+                <th>Статус / Роль</th>
+                @foreach (var h in Model.Hours)
+                {
+                    <th>@($"{h:00}:00")</th>
+                }
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var row in Model.Rows)
+            {
+                <tr class="@(row.IsDirector ? "table-secondary fw-semibold" : "")">
+                    <td class="text-start">@row.PersonName</td>
+                    <td class="text-muted small">@row.Position</td>
+                    @foreach (var h in Model.Hours)
+                    {
+                        var status = row.HourlyStatus[h];
+                        var note = row.HourlyNotes[h];
+                        var cellClass = status switch
+                        {
+                            CellStatus.Free => "bg-success bg-opacity-25 text-success",
+                            CellStatus.Rehearsal => "bg-warning bg-opacity-50 text-dark",
+                            CellStatus.Unavailable => "bg-danger bg-opacity-50 text-dark",
+                            _ => ""
+                        };
+                        <td class="@cellClass" title="@note">
+                            @(status == CellStatus.Free ? "✓" : status == CellStatus.Rehearsal ? "Реп." : "×")
+                        </td>
+                    }
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
